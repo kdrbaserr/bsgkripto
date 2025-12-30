@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+encryption_key.json
+.DS_Store
